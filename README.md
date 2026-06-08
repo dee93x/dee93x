@@ -1,6 +1,6 @@
  # Hi, I'm David Moa 👋
  
-  🎯 Aspiring IT Support Specialist & Cybersecurity Enthusiast
+  🎯 Aspiring IT Support Specialist &  Cybersecurity SOC Analyst Enthusiast
  
   📚 Currently studying: Google IT Support Certificate
  
